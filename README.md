@@ -1,9 +1,5 @@
 I build open-source dev tools and ship them as products.
 
-![Contributions today](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fakshitkrnagpal%2Fakshitkrnagpal%2Factivity%2Ftoday.json)
-![Contributions in the last 7 days](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fakshitkrnagpal%2Fakshitkrnagpal%2Factivity%2Fweek.json)
-![Contributions in the last 30 days](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fakshitkrnagpal%2Fakshitkrnagpal%2Factivity%2Fmonth.json)
-<br>
 ![AI tokens today](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fakshitkrnagpal%2Fakshitkrnagpal%2Fai-usage%2Ftoday.json)
 ![AI tokens in the last 7 days](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fakshitkrnagpal%2Fakshitkrnagpal%2Fai-usage%2Fweek.json)
 ![AI tokens in the last 30 days](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fakshitkrnagpal%2Fakshitkrnagpal%2Fai-usage%2Fmonth.json)
