@@ -1,20 +1,13 @@
 I build open-source dev tools and ship them as products.
 
-#### Open source
+<p>
+<a href="https://www.toolstile.com"><picture><source media="(max-width: 1011px)" srcset="assets/cards/toolstile-compact.svg"><img src="assets/cards/toolstile.svg" width="840" alt="Toolstile: Access control for coding agents' MCP tools"></picture></a>
+<a href="https://offerkit.dev"><img src="assets/cards/offerkit.svg" width="418" alt="OfferKit: Self-hostable coupons, loyalty and referrals"></a>
+<a href="https://akshit.io/porch"><img src="assets/cards/porch.svg" width="418" alt="Porch: Stable named URLs for local dev servers"></a>
+<a href="https://unmissed.dev"><img src="assets/cards/unmissed.svg" width="418" alt="Unmissed: The open-source webhook inbox"></a>
+<a href="https://edgepush.dev"><img src="assets/cards/edgepush.svg" width="418" alt="EdgePush: Open-source Expo Push on Cloudflare Workers"></a>
+<a href="https://www.promptlens.io"><img src="assets/cards/promptlens.svg" width="418" alt="PromptLens: Evals and observability for LLMs and agents"></a>
+<a href="https://hookbell.com"><img src="assets/cards/hookbell.svg" width="418" alt="HookBell: Push notifications for your webhooks"></a>
+</p>
 
-| Project | What it does | Source |
-| --- | --- | --- |
-| <a href="https://unmissed.dev"><img src="assets/unmissed.png" width="20" height="20" align="absmiddle"></a> [**Unmissed**](https://unmissed.dev) | The open-source webhook inbox | [GitHub](https://github.com/unmissed/unmissed) |
-| <a href="https://www.toolstile.com"><img src="assets/toolstile.png" width="20" height="20" align="absmiddle"></a> [**Toolstile**](https://www.toolstile.com) | Access control for coding agents' MCP tools | [GitHub](https://github.com/toolstile/toolstile) |
-| <a href="https://akshit.io/porch"><img src="assets/porch.png" width="20" height="20" align="absmiddle"></a> [**Porch**](https://akshit.io/porch) | Stable named URLs for local dev servers | [GitHub](https://github.com/akshitkrnagpal/porch) |
-| <a href="https://akshit.io/portlessbar"><img src="assets/portlessbar.png" width="20" height="20" align="absmiddle"></a> [**PortlessBar**](https://akshit.io/portlessbar) | Mac menu bar for your Portless dev servers | [GitHub](https://github.com/akshitkrnagpal/portlessbar) |
-| <a href="https://offerkit.dev"><img src="assets/offerkit.png" width="20" height="20" align="absmiddle"></a> [**OfferKit**](https://offerkit.dev) | Self-hostable coupons, loyalty and referrals | [GitHub](https://github.com/offerkit/offerkit) |
-| <a href="https://edgepush.dev"><img src="assets/edgepush.png" width="20" height="20" align="absmiddle"></a> [**EdgePush**](https://edgepush.dev) | Open-source Expo Push on Cloudflare Workers | [GitHub](https://github.com/akshitkrnagpal/edgepush) |
-
-#### Products
-
-| Product | What it does |
-| --- | --- |
-| <a href="https://hookbell.com"><img src="assets/hookbell.png" width="20" height="20" align="absmiddle"></a> [**HookBell**](https://hookbell.com) | Push notifications for your webhooks |
-| <a href="https://www.promptlens.io"><img src="assets/promptlens.png" width="20" height="20" align="absmiddle"></a> [**PromptLens**](https://www.promptlens.io) | Evals and observability for LLMs and agents |
-| <a href="https://zenseo.app"><img src="assets/zenseo.png" width="20" height="20" align="absmiddle"></a> [**ZenSEO**](https://zenseo.app) | Get new pages indexed by search engines faster |
+Open source: [Toolstile](https://github.com/toolstile/toolstile) · [OfferKit](https://github.com/offerkit/offerkit) · [Porch](https://github.com/akshitkrnagpal/porch) · [Unmissed](https://github.com/unmissed/unmissed) · [EdgePush](https://github.com/akshitkrnagpal/edgepush)
