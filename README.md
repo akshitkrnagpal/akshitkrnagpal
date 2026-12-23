@@ -1,5 +1,3 @@
-I build open-source dev tools and ship them as products.
-
 <p>
 <a href="https://www.toolstile.com"><picture><source media="(max-width: 1011px)" srcset="assets/cards/toolstile-compact.svg"><img src="assets/cards/toolstile.svg" width="840" alt="Toolstile: Access control for coding agents' MCP tools"></picture></a>
 <a href="https://offerkit.dev"><img src="assets/cards/offerkit.svg" width="418" alt="OfferKit: Self-hostable coupons, loyalty and referrals"></a>
